@@ -1,43 +1,88 @@
-# Mental Health App UI (Flutter)
+<div align="right">
 
-A Flutter UI slicing of a mental-health check-in app: a daily mood picker and a list of exercises.
+**English** · [Bahasa Indonesia](README.id.md)
 
-<p align="center">
-  <img src="https://i.postimg.cc/DzWt4FVn/Jepretan-Layar-2023-06-11-pukul-21-42-38.png" alt="Mental Health UI" width="250">
-</p>
+</div>
 
-📸 [See it on Instagram](https://www.instagram.com/p/CtWpzL-BcmX/)
+# Tenangin: mood check-in app
+
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
+
+Tenangin is a mental health check-in screen. A greeting asks how you feel, you pick a mood from Bad to Excellent, and a list of exercises follows.
+
+**Product form:** a single-screen Flutter app. It is a UI study, not a health service.
+
+## Table of contents
+
+- [Screenshots](#screenshots)
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
+
+## Screenshots
+
+|   |
+|---|
+| <img src="https://i.postimg.cc/DzWt4FVn/Jepretan-Layar-2023-06-11-pukul-21-42-38.png" alt="Tenangin 1" width="200" /> |
+
+Demo video: [Instagram](https://www.instagram.com/p/CtWpzL-BcmX/)
+
+## Background
+
+A daily check-in should take seconds. This project practises a mood picker with emoticon faces and a short exercise list, without extra packages.
 
 ## Features
 
-- "Good Morning" greeting header with search
-- "How do you feel?" mood picker: Bad, Fine, Well, Excellent (emoticon faces)
-- Exercise list with reusable tiles
-- Bottom navigation bar
+**Check-in**
+- Greeting header with search.
+- Mood picker with Bad, Fine, Well and Excellent.
+- List of exercises.
 
-## Tech
+## Architecture
 
-Flutter · Dart (Material widgets only, no extra packages)
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
+```
 
-## Run locally
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `>=2.18.2 <3.0.0`) |
+
+## Testing
+
+No project tests yet. The only test is the counter test that `flutter create` generates, and it does not match this app.
+
+## Status
+
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
+
+## Getting started
+
+### Requirements
+
+- Flutter 3.3 (Dart SDK `>=2.18.2 <3.0.0`). Flutter 3.10 and newer ship Dart 3, so raise the SDK constraint in `pubspec.yaml` first to build with a current Flutter.
+
+### Run
 
 ```bash
-git clone https://github.com/Rizky28eka/MentalHealth-UI.git
-cd MentalHealth-UI
+git clone https://github.com/Rizky28eka/tenangin.git
+cd tenangin
 flutter pub get
 flutter run
 ```
 
-## Structure
-
-```
-lib/pages/home_page.dart       home screen
-lib/utils/emoticon_face.dart   mood button
-lib/utils/exercise_title.dart  exercise tile
-```
-
 ## Author
 
-Made by **Rizky Eka Haryadi** · [heyeka.io](https://heyeka.io) · [GitHub](https://github.com/Rizky28eka)
-
-If this helped you, a ⭐ on the repo is appreciated.
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
